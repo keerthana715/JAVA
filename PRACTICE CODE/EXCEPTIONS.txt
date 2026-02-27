@@ -1,0 +1,91 @@
+------EXCEPTIONS------
+1.BASIC ARITHMETIC EXCEPTION
+public class Main {
+    public static void main(String[] args) {
+
+        try {
+            int a = 10;
+            int b = 0;
+            int result = a / b;
+            System.out.println(result);
+        }
+        catch(ArithmeticException e) {
+            System.out.println("Cannot divide by zero");
+        }
+
+    }
+}
+2.ARRAY INDEX OUT OF BOUNDS
+public class Main {
+    public static void main(String[] args) {
+
+        try {
+            int[] arr = {1, 2, 3};
+            System.out.println(arr[5]);
+        }
+        catch(ArrayIndexOutOfBoundsException e) {
+            System.out.println("Invalid array index");
+        }
+
+    }
+}
+3.NULL POINTER EXCEPTION
+public class Main {
+    public static void main(String[] args) {
+
+        try {
+            String str = null;
+            System.out.println(str.length());
+        }
+        catch(NullPointerException e) {
+            System.out.println("String is null");
+        }
+
+    }
+}
+4.NUMBER FORMAT EXCEPTION
+public class Main {
+    public static void main(String[] args) {
+
+        try {
+            String str = "abc";
+            int num = Integer.parseInt(str);
+            System.out.println(num);
+        }
+        catch(NumberFormatException e) {
+            System.out.println("Invalid number format");
+        }
+
+    }
+}
+5.MULTIPLE CATCH BLOCKS
+public class Main {
+    public static void main(String[] args) {
+
+        try {
+            int[] arr = {1, 2, 3};
+            int a = 10 / 0;
+            System.out.println(arr[5]);
+        }
+        catch(ArithmeticException e) {
+            System.out.println("Arithmetic Exception");
+        }
+        catch(ArrayIndexOutOfBoundsException e) {
+            System.out.println("Array Index Exception");
+        }
+
+    }
+}
+6.USING THROW KEYWORD
+public class Program7 {
+    public static void main(String[] args) {
+
+        int age = 15;
+
+        if(age < 18) {
+            throw new ArithmeticException("Not eligible to vote");
+        }
+
+        System.out.println("Eligible to vote");
+    }
+}

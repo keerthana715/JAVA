@@ -1,0 +1,231 @@
+--Arrays---
+Print Array
+
+import java.util.Scanner;
+public class Main{
+    public static void main(String[]args){
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();   
+        int[]arr=new int[n]; 
+        for(int i=0;i<n;i++) {
+            arr[i]=sc.nextInt();
+        }
+        for(int i=0;i<n;i++){
+            System.out.print(arr[i]+" ");
+        }
+    }
+}
+
+Chef Team
+
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int T=sc.nextInt();  
+        while (T>0){
+            int N=sc.nextInt();
+            int evenCount=0;
+            int oddCount=0;
+            for (int i=1;i<=N; i++) {
+                if (N % i == 0) {  
+                    if (i % 2 == 0) {
+                        evenCount++;
+                    } else {
+                        oddCount++;
+                    }
+                }
+            }
+            if (evenCount == oddCount) {
+                System.out.println(1);
+            } else {
+                System.out.println(0);
+            }
+            T--;
+        }
+    }
+
+Solve the Case
+
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int T = sc.nextInt();
+        while (T > 0) {
+            int n = sc.nextInt();
+            int[] arr = new int[n];
+
+            for (int i = 0; i < n; i++) {
+                arr[i] = sc.nextInt();
+            }
+            if (n > 0) {
+                System.out.print(arr[0] + " ");
+                for (int i = 1; i < n; i++) {
+                    if (arr[i] != arr[i - 1]) {
+                        System.out.print(arr[i] + " ");
+                    }
+                }
+            }
+            System.out.println();
+            T--;
+        }
+    }
+}
+
+Multiply the Array
+
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int T=sc.nextInt();   
+        while(T-->0){
+            int N=sc.nextInt();  
+            long product=1;     
+            for (int i=0;i<N;i++) {
+                product=product*sc.nextInt();
+            }
+            System.out.println(product);
+        }
+    }
+}
+
+Compartment Weight
+
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int T = sc.nextInt();
+        while (T > 0) {
+            int N = sc.nextInt();
+            long total = 0;
+            long[] arr = new long[N];
+            for (int i = 0; i < N; i++) {
+                arr[i] = sc.nextLong();
+                total = total + arr[i];
+            }
+            int q = sc.nextInt();
+            for (int i = 0; i < q; i++) {
+                int S = sc.nextInt();
+                int E = sc.nextInt();
+                long W = sc.nextLong();
+                long count = E - S + 1;
+                total = total + (count * W);
+            }
+            System.out.println(total);
+
+            T--;
+        }
+    }
+}
+
+Sum of array Element
+
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int T = sc.nextInt();
+        while (T > 0) {
+            int N = sc.nextInt();
+            long sum = 0;
+            for (int i = 0; i < N; i++) {
+                long num = sc.nextLong();
+                sum = sum + num;
+            }
+            System.out.println(sum);
+            T--;
+        }
+    }
+}
+
+Max Elementin the Array
+
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int N = sc.nextInt();
+        int max = sc.nextInt();  
+        for (int i = 1; i < N; i++) {
+            int num = sc.nextInt();
+            if (num > max) {
+                max = num;
+            }
+        }
+
+        System.out.println(max);
+    }
+}
+
+Reverse Array
+
+import java.util.Scanner;
+public class Main {
+    public static void printReverse(long[] arr, int index) {
+        if (index < 0) {
+            return;
+        }
+        System.out.print(arr[index] + " ");
+        printReverse(arr, index - 1);
+    }
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int N = sc.nextInt();
+        long[] arr = new long[N];
+        for (int i = 0; i < N; i++) {
+            arr[i] = sc.nextLong();
+        }
+        printReverse(arr, N - 1);
+    }
+}
+
+palindrome
+
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int[] arr = new int[n];
+        for (int i = 0; i < n; i++) {
+            arr[i] = sc.nextInt();
+        }
+        boolean isPalindrome = true;
+        for (int i = 0; i < n / 2; i++) {
+            if (arr[i] != arr[n - 1 - i]) {
+                isPalindrome = false;
+                break;
+            }
+        }
+        if (isPalindrome) {
+            System.out.println("Yes");
+        } else {
+            System.out.println("No");
+        }
+    }
+}
+
+Fibonacci
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int N = sc.nextInt();
+        long a = 1;  // Fib(0)
+        long b = 1;  // Fib(1)
+        if (N == 1) {
+            System.out.println(1);
+            return;
+        }
+        long result = 1;
+        for (int i = 2; i <= N; i++) {
+            result = a + b;
+            a = b;
+            b = result;
+        }
+        System.out.println(result);
+    }
+}

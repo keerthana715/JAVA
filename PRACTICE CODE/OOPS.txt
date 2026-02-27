@@ -1,0 +1,175 @@
+------OOPS CONCEPTS------
+1. Class and Object
+
+class Student {
+    int id;
+    String name;
+
+    void display() {
+        System.out.println(id + " " + name);
+    }
+
+    public static void main(String[] args) {
+        Student s1 = new Student();
+        s1.id = 101;
+        s1.name = "Ayesha";
+        s1.display();
+    }
+}
+
+2. Method in Class
+
+class Calculator {
+    int add(int a, int b) {
+        return a + b;
+    }
+
+    public static void main(String[] args) {
+        Calculator c = new Calculator();
+        System.out.println(c.add(10, 20));
+    }
+}
+
+3. Constructor Example
+
+class Employee {
+    int id;
+    String name;
+
+    Employee(int i, String n) {
+        id = i;
+        name = n;
+    }
+
+    void display() {
+        System.out.println(id + " " + name);
+    }
+
+    public static void main(String[] args) {
+        Employee e1 = new Employee(1, "John");
+        e1.display();
+    }
+}
+
+4. Constructor Overloading
+
+class Person {
+    String name;
+    int age;
+
+    Person() {
+        name = "Unknown";
+        age = 0;
+    }
+
+    Person(String n, int a) {
+        name = n;
+        age = a;
+    }
+
+    void display() {
+        System.out.println(name + " " + age);
+    }
+
+    public static void main(String[] args) {
+        Person p1 = new Person();
+        Person p2 = new Person("Ayesha", 22);
+
+        p1.display();
+        p2.display();
+    }
+}
+
+5. Inheritance
+
+class Animal {
+    void eat() {
+        System.out.println("Eating...");
+    }
+}
+
+class Dog extends Animal {
+    void bark() {
+        System.out.println("Barking...");
+    }
+
+    public static void main(String[] args) {
+        Dog d = new Dog();
+        d.eat();
+        d.bark();
+    }
+}
+
+6. Method Overriding
+
+class Vehicle {
+    void run() {
+        System.out.println("Vehicle is running");
+    }
+}
+
+class Car extends Vehicle {
+    void run() {
+        System.out.println("Car is running");
+    }
+
+    public static void main(String[] args) {
+        Car c = new Car();
+        c.run();
+    }
+}
+
+7. Method Overloading
+
+class MathOperations {
+    int add(int a, int b) {
+        return a + b;
+    }
+
+    int add(int a, int b, int c) {
+        return a + b + c;
+    }
+
+    public static void main(String[] args) {
+        MathOperations m = new MathOperations();
+        System.out.println(m.add(5, 10));
+        System.out.println(m.add(5, 10, 15));
+    }
+}
+
+8. Encapsulation
+
+class Account {
+    private int balance;
+
+    public void setBalance(int b) {
+        balance = b;
+    }
+
+    public int getBalance() {
+        return balance;
+    }
+
+    public static void main(String[] args) {
+        Account a = new Account();
+        a.setBalance(5000);
+        System.out.println(a.getBalance());
+    }
+}
+
+9. Abstraction
+
+abstract class Shape {
+    abstract void draw();
+}
+
+class Circle extends Shape {
+    void draw() {
+        System.out.println("Drawing Circle");
+    }
+
+    public static void main(String[] args) {
+        Shape s = new Circle();
+        s.draw();
+    }
+}  

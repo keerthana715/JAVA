@@ -1,0 +1,108 @@
+-------MATRICES-----
+1.PRINT DIAGONAL ELEMENTS
+public class Main {
+    public static void main(String[] args) {
+
+        char ch = '5';
+
+        if((ch >= 'a' && ch <= 'z') || (ch >= 'A' && ch <= 'Z')) {
+            System.out.println("Alphabet");
+        } 
+        else if(ch >= '0' && ch <= '9') {
+            System.out.println("Digit");
+        } 
+        else {
+            System.out.println("Special Character");
+        }
+    }
+}
+2.TRANSPOSE OF A MATRIX
+public class Main {
+    public static void main(String[] args) {
+
+        int[][] matrix = {
+            {1, 2, 3},
+            {4, 5, 6}
+        };
+
+        for(int i = 0; i < 3; i++) {
+            for(int j = 0; j < 2; j++) {
+                System.out.print(matrix[j][i] + " ");
+            }
+            System.out.println();
+        }
+    }
+}
+3.MULTIPLY TWO MATRICES
+public class Program4 {
+    public static void main(String[] args) {
+
+        int[][] a = {
+            {1, 2},
+            {3, 4}
+        };
+
+        int[][] b = {
+            {5, 6},
+            {7, 8}
+        };
+
+        int[][] result = new int[2][2];
+
+        for(int i = 0; i < 2; i++) {
+            for(int j = 0; j < 2; j++) {
+                result[i][j] = 0;
+
+                for(int k = 0; k < 2; k++) {
+                    result[i][j] += a[i][k] * b[k][j];
+                }
+
+                System.out.print(result[i][j] + " ");
+            }
+            System.out.println();
+        }
+    }
+}
+4.ADD TWO MATRICES
+public class Program2 {
+    public static void main(String[] args) {
+
+        int[][] a = {
+            {1, 2},
+            {3, 4}
+        };
+
+        int[][] b = {
+            {5, 6},
+            {7, 8}
+        };
+
+        int[][] sum = new int[2][2];
+
+        for(int i = 0; i < 2; i++) {
+            for(int j = 0; j < 2; j++) {
+                sum[i][j] = a[i][j] + b[i][j];
+                System.out.print(sum[i][j] + " ");
+            }
+            System.out.println();
+        }
+    }
+}
+5.PRINT A MATRIX
+public class Program1 {
+    public static void main(String[] args) {
+
+        int[][] matrix = {
+            {1, 2, 3},
+            {4, 5, 6},
+            {7, 8, 9}
+        };
+
+        for(int i = 0; i < 3; i++) {
+            for(int j = 0; j < 3; j++) {
+                System.out.print(matrix[i][j] + " ");
+            }
+            System.out.println();
+        }
+    }
+}
